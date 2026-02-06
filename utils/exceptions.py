@@ -1,0 +1,2 @@
+class FileParsingError(Exception):
+    pass

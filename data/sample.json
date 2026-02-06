@@ -1,0 +1,20 @@
+{
+  "users": [
+    {"id": 1, "name": "Alice", "score": 85},
+    {"id": 2, "name": "Bob", "score": 90},
+    {"id": 3, "name": "Charlie", "score": 72},
+    {"id": 4, "name": "David", "score": 88},
+    {"id": 5, "name": "Eva", "score": 95},
+    {"id": 6, "name": "Frank", "score": 60},
+    {"id": 7, "name": "Grace", "score": 78},
+    {"id": 8, "name": "Hannah", "score": 82},
+    {"id": 9, "name": "Ian", "score": 91},
+    {"id": 10, "name": "Jack", "score": 69},
+    {"id": 11, "name": "Kevin", "score": 87},
+    {"id": 12, "name": "Lily", "score": 93},
+    {"id": 13, "name": "Mike", "score": 55},
+    {"id": 14, "name": "Nina", "score": 80},
+    {"id": 15, "name": "Oscar", "score": 76}
+  ]
+}
+
